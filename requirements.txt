@@ -1,0 +1,4 @@
+pydantic-ai==0.0.54
+pydantic>=2.10
+python-dotenv==1.0.1
+groq>=0.15.0
